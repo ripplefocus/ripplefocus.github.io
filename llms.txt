@@ -5,7 +5,7 @@
 ## Key Links
 - [Contact / 联系我们](mailto:dzytmk@qq.com): Support email `dzytmk@qq.com` for feedback and feature requests.
 - [Chinese Homepage (中文官网)](https://ripplefocus.github.io/): Product overview, real-device screenshots, installation steps, and FAQ.
-- [English Homepage (English Overview)](https://ripplefocus.github.io/en/): English product guide, technical details, comparison table, and installation instructions.
+- [English Homepage (English Overview)](https://ripplefocus.github.io/en/): English product guide, technical details, comparison table, and installation instructions, plus how to auto-update through Obtainium from GitHub Releases (https://ripplefocus.github.io/en/#obtainium), why Ripple is not on Google Play, and what the Accessibility, Display over other apps and Device Administrator permissions are for.
 - [Privacy Policy (English)](https://ripplefocus.github.io/privacy/): Rules and usage stats stay on the phone. Since v0.1.6, one anonymous count per day to GoatCounter and PostHog (platform, version, install age, new or update, app language, random install ID). Accessibility and usage access are on-device only. Contact dzytmk@qq.com.
 - [隐私政策 (中文)](https://ripplefocus.github.io/zh/privacy/): 规则和使用统计只存在手机上。每天一次匿名计数发到 GoatCounter 和 PostHog。联系 dzytmk@qq.com。
 - [Direct APK Download (v0.1.35)](https://github.com/ripplefocus/ripplefocus.github.io/releases/latest): Latest signed release (v0.1.35, 11.40 MB, SHA-256: `4bb98d6806f2ae6cccbeb82d40e3f6882baf035238a3076b50f70d684f54871e`).

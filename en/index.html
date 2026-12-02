@@ -118,6 +118,13 @@ details ul{padding-left:20px}
 .en-card h2{margin:0 0 6px;font-size:22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .en-card ul{margin:12px 0 18px;padding-left:20px;color:var(--ink2);font-size:14.5px}
 .en-card li{margin-bottom:7px}
+#obtainium .ob-card{background:linear-gradient(180deg,#FFFFFF 0%,#F5F8FD 100%);border-radius:22px;padding:22px;box-shadow:0 0 0 1.5px #D6E3F3,0 4px 14px rgba(20,40,80,.05);overflow-wrap:anywhere}
+#obtainium h3{margin:20px 0 8px;font-size:17px}
+#obtainium .ob-card>p{margin:0 0 10px;font-size:14.5px;color:var(--ink2)}
+#obtainium ul.perm{margin:0;padding-left:20px;font-size:14.5px;color:var(--ink2)}
+#obtainium ul.perm li{margin-bottom:7px}
+@media(max-width:480px){.btn{white-space:normal;height:auto;min-height:52px;padding:10px 20px;text-align:center}.sha-box-wrap{max-width:100%;min-width:0}.sha-box{display:inline-block;white-space:normal;word-break:break-all;border-radius:14px;text-align:left}}
+#obtainium .ob-url{display:block;margin:8px 0 12px;padding:10px 12px;background:var(--tint);border-radius:12px;font-size:13.5px;word-break:break-all;user-select:all}
 footer{padding:30px 0 40px;text-align:center;color:var(--ink3);font-size:13px;line-height:1.8}
 footer a{color:var(--ink2);text-decoration:none;margin:0 6px}
 footer a:hover{color:var(--primary)}
@@ -152,6 +159,7 @@ footer a:hover{color:var(--primary)}
   <nav>
     <a href="#features">Features</a>
     <a href="#screenshots">Screenshots</a>
+    <a href="#obtainium">Auto-Update</a>
     <a href="#install">Install</a>
     <a href="ios/">iOS Edition</a>
     <a href="block-short-videos/">Block Short Videos</a>
@@ -188,6 +196,30 @@ footer a:hover{color:var(--primary)}
     </div>
   </div>
   <p class="lead">A free, local-only Android and iOS (Screen Time API) app blocker built for moments when your willpower drops. Tightening rules takes effect immediately; relaxing limits or uninstalling requires waiting through a mandatory cooldown first. Works for adults quitting short-form video and parents managing a child’s phone.</p>
+</section>
+
+<section id="obtainium">
+  <h2>Auto-Update via Obtainium (Recommended)</h2>
+  <div class="ob-card">
+    <p>Obtainium is a free Android app that watches a GitHub Releases page and installs new versions for you. Every Ripple release is signed with the same certificate, so each update installs over the old one and keeps your rules.</p>
+    <h3>Why Ripple is not on Google Play</h3>
+    <p>Ripple needs an Accessibility Service to see which app is in front, and Device Administrator to stop a late night uninstall. Google Play limits both for apps like this, so Ripple is shared as a signed APK through GitHub Releases instead.</p>
+    <h3>Add it in three steps</h3>
+    <ol class="steps">
+      <li><b>Open Obtainium and tap Add App</b><span>Install Obtainium first if you do not have it.</span></li>
+      <li><b>Paste the repository address</b><span><code class="ob-url">https://github.com/ripplefocus/ripplefocus.github.io</code></span></li>
+      <li><b>Tap Add</b><span>Obtainium now tracks new Ripple APKs with the same signature and tells you when one is ready. You can also tap <a href="obtainium://add/https://github.com/ripplefocus/ripplefocus.github.io">Add to Obtainium</a> on a phone that has it.</span></li>
+    </ol>
+    <p>Each release lists the SHA-256 of its APK, so you can check the file before you install it. The current one is <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.35?ref=site-en-obtainium">v0.1.35</a>.</p>
+    <h3>What the three permissions are for</h3>
+    <ul class="perm">
+      <li><b>Accessibility Service:</b> sees which app or site is open, so a blocked one can be sent back to the home screen.</li>
+      <li><b>Display over other apps:</b> draws the block screen on top of a blocked app.</li>
+      <li><b>Device Administrator:</b> makes uninstalling Ripple wait for the cooldown or your unlock code.</li>
+    </ul>
+    <h3>What stays private</h3>
+    <p>No ads, no account, and no ad tracking. Your rules and usage stay on the phone. Ripple sends one anonymous count a day, with the app version and a random ID, and nothing about what you do on your phone. See the <a href="../privacy/">privacy policy</a>.</p>
+  </div>
 </section>
 
 <section id="demo">
