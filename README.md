@@ -7,7 +7,7 @@
 涟漪是一款支持 **Android 8.0+** 与 **iOS 16.0+（Screen Time API）** 的自控与防沉迷小工具：到点让手机安静下来，给刷不停的 App 定个每日时长；想放松规则或卸载，先等一会儿。无论自己戒短视频，还是家长给孩子管手机都能用。
 
 - **官方网站**：<https://ripplefocus.github.io/> （[English Site](https://ripplefocus.github.io/en/) · [iOS 专区](https://ripplefocus.github.io/ios/)）
-- **下载安卓最新版（v0.1.35）**：[GitHub Release 最新版](https://github.com/ripplefocus/ripplefocus.github.io/releases/latest)（11.40 MB，国内免梯直连：[ripplefocus.github.io/dl/ripple-latest.apk](https://ripplefocus.github.io/dl/ripple-latest.apk)）
+- **下载安卓最新版（v0.1.35）**：[GitHub Release 最新版](https://github.com/ripplefocus/ripplefocus.github.io/releases/latest)（11.50 MB，国内免梯直连：[ripplefocus.github.io/dl/ripple-latest.apk](https://ripplefocus.github.io/dl/ripple-latest.apk)）
 - **下载 iOS 最新版（v0.1.5）**：[ripple-v0.1.5.ipa](https://github.com/ripplefocus/ripplefocus.github.io/releases/download/v0.1.5/ripple-v0.1.5.ipa)（7.40 MB，国内免梯直连：[ripplefocus.github.io/dl/ripple-v0.1.5.ipa](https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa)）
 
 手机扫码下载（打开下载页，不要直接对着安装包扫码）：
