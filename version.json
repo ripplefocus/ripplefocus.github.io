@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/releases/470012387",
-  "assets_url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/releases/470012387/assets",
-  "upload_url": "https://uploads.github.com/repos/ripplefocus/ripplefocus.github.io/releases/470012387/assets{?name,label}",
-  "html_url": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.36",
-  "id": 470012387,
+  "url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/releases/470917548",
+  "assets_url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/releases/470917548/assets",
+  "upload_url": "https://uploads.github.com/repos/ripplefocus/ripplefocus.github.io/releases/470917548/assets{?name,label}",
+  "html_url": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.37",
+  "id": 470917548,
   "author": {
     "login": "tumingke0",
     "id": 14247548,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOVYHbwM4cA9Hj",
-  "tag_name": "v0.1.36",
+  "node_id": "RE_kwDOVYHbwM4cEaGs",
+  "tag_name": "v0.1.37",
   "target_commitish": "main",
-  "name": "涟漪 (Ripple) v0.1.36",
+  "name": "涟漪 (Ripple) v0.1.37",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-04T12:12:38Z",
-  "updated_at": "2026-12-05T04:16:28Z",
-  "published_at": "2026-12-05T04:16:28Z",
+  "created_at": "2026-12-06T00:35:03Z",
+  "updated_at": "2026-12-06T05:07:47Z",
+  "published_at": "2026-12-06T05:07:47Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/releases/assets/835214718",
-      "id": 835214718,
-      "node_id": "RA_kwDOVYHbwM4xyF1-",
-      "name": "ripple-v0.1.36.apk",
+      "url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/releases/assets/839572787",
+      "id": 839572787,
+      "node_id": "RA_kwDOVYHbwM4yCt0z",
+      "name": "ripple-v0.1.37.apk",
       "label": "",
       "uploader": {
         "login": "tumingke0",
@@ -65,36 +65,15 @@
       },
       "content_type": "application/vnd.android.package-archive",
       "state": "uploaded",
-      "size": 12056606,
-      "digest": "sha256:80c0dc593f26bb42ac5c23962867355de7b28c66e75f3ba2a1594582ac364400",
+      "size": 12082798,
+      "digest": "sha256:4c6f1b3e7bf9bd02039a6f964064325d991de277deeb2162cede4547eb8b7540",
       "download_count": 0,
-      "created_at": "2026-12-05T04:16:22Z",
-      "updated_at": "2026-12-05T04:16:26Z",
-      "browser_download_url": "https://github.com/ripplefocus/ripplefocus.github.io/releases/download/v0.1.36/ripple-v0.1.36.apk"
+      "created_at": "2026-12-06T05:07:45Z",
+      "updated_at": "2026-12-06T05:07:46Z",
+      "browser_download_url": "https://github.com/ripplefocus/ripplefocus.github.io/releases/download/v0.1.37/ripple-v0.1.37.apk"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/tarball/v0.1.36",
-  "zipball_url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/zipball/v0.1.36",
-  "body": "## What's New (Android v0.1.36)\n\n- Amap (高德地图), Baidu Maps and Google Maps are now always allowed, like the Calculator and Weather apps. Schedules, daily limits, open limits and Complete Lock no longer stop navigation. Amap for cars and Google Maps Go are included.\n\nThis change is Android only. The iPhone app stays at v0.1.5.\n\n## Install and verify\n\n- File: `ripple-v0.1.36.apk` (12,056,606 bytes)\n- SHA-256: `80c0dc593f26bb42ac5c23962867355de7b28c66e75f3ba2a1594582ac364400`\n- Check it with `shasum -a 256 ripple-v0.1.36.apk` before you install.\n- Auto-update with Obtainium: add `https://github.com/ripplefocus/ripplefocus.github.io`. Every release is signed with the same certificate, so updates install over the old version. Steps: https://ripplefocus.github.io/en/#obtainium\n- Ripple is not on Google Play because it needs an Accessibility Service and Device Administrator for uninstall protection.\n\n---\n\n## 更新内容（安卓 v0.1.36）\n\n- 高德地图、百度地图、谷歌地图现在始终放行，和计算器、天气一样。自律时段、每日时长、打开次数限制和完全锁定都不会再拦导航。高德车机版和谷歌地图 Go 也包含在内。\n\n这个改动只在安卓上有，iPhone 版仍是 v0.1.5。\n\nSHA-256：`80c0dc593f26bb42ac5c23962867355de7b28c66e75f3ba2a1594582ac364400`\n",
-  "version": "0.1.36",
-  "versionCode": 71,
-  "apkSizeBytes": 12056606,
-  "sha256": "80c0dc593f26bb42ac5c23962867355de7b28c66e75f3ba2a1594582ac364400",
-  "downloadUrl": "https://ripplefocus.github.io/dl/ripple-v0.1.36.apk",
-  "mirrors": [
-    "https://ripplefocus.github.io/dl/ripple-v0.1.36.apk",
-    "https://gh-proxy.com/https://github.com/ripplefocus/ripplefocus.github.io/releases/download/v0.1.36/ripple-v0.1.36.apk",
-    "https://github.com/ripplefocus/ripplefocus.github.io/releases/download/v0.1.36/ripple-v0.1.36.apk",
-    "https://github.com/tumingke0/ripple/releases/download/v0.1.36/ripple-v0.1.36.apk"
-  ],
-  "iosVersion": "0.1.5",
-  "iosDownloadUrl": "https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa",
-  "ipaSha256": "3b7fca162f27b7033e45fe762f59587214bb7cb2c9cd1f4dcf047afb4f472f0f",
-  "ipaSizeBytes": 7764400,
-  "iosMirrors": [
-    "https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa",
-    "https://gh-proxy.com/https://github.com/ripplefocus/ripplefocus.github.io/releases/download/v0.1.5/ripple-v0.1.5.ipa",
-    "https://github.com/ripplefocus/ripplefocus.github.io/releases/download/v0.1.5/ripple-v0.1.5.ipa",
-    "https://github.com/tumingke0/ripple/releases/download/v0.1.5/ripple-v0.1.5.ipa"
-  ]
+  "tarball_url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/tarball/v0.1.37",
+  "zipball_url": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/zipball/v0.1.37",
+  "body": "## What's New (Android v0.1.37)\n\n- When your allowance runs out and you ask for a bit more, and on the Rest page, you now write the reason yourself. It needs at least 5 characters, and spaces don't count. The button works once you have written enough. The plan below it is off by default, and you can turn it on if you want it.\n- When you use an unlock code, the reason is optional.\n- When Ripple has stopped blocking, for example because the Accessibility switch was turned off, a card at the top of the home screen says what went wrong and where to turn it back on for your phone brand. You can swipe it away for now.\n- While a schedule, Focus Mode or Complete Lock is running, or while Anti-Uninstall is on, the phone's Date and time settings can't be opened. A page explains why the time can't be changed now and when it can.\n- Stronger clock protection. If the time jumps forward after a reboot and hasn't been checked online yet, running limits continue from the time they had left before the reboot. Ripple checks the time once you're online. The home screen tells you when the phone just rebooted or the phone time was changed.\n- On a new install, up to 10 apps can be allowed during focus by default, up from 5. Saved settings stay the same.\n- On ColorOS, Anti-Uninstall now also blocks the Device Admin page when it opens with a verification code dialog first.\n\nThis update is Android only. The iPhone app stays at v0.1.5.\n\n## Install and verify\n\n- File: `ripple-v0.1.37.apk` (12,082,798 bytes)\n- SHA-256: `4c6f1b3e7bf9bd02039a6f964064325d991de277deeb2162cede4547eb8b7540`\n- Check it with `shasum -a 256 ripple-v0.1.37.apk` before you install.\n- Auto-update with Obtainium: add `https://github.com/ripplefocus/ripplefocus.github.io`. Every release is signed with the same certificate, so updates install over the old version. Steps: https://ripplefocus.github.io/en/#obtainium\n- Ripple is not on Google Play because it needs an Accessibility Service and Device Administrator for uninstall protection.\n\n---\n\n## 更新内容（安卓 v0.1.37）\n\n- 额度用完写原因多刷一会儿，还有休息页写原因继续用，现在都改成自己写一句话，至少 5 个字，空格不算。写够了按钮才能点。下面的计划默认关着，需要时再打开。\n- 用解锁码时，原因可以不写。\n- 涟漪没在拦截时（比如无障碍开关被关掉了），首页最上面会出现一张卡片，写明哪里出了问题，并按手机品牌写好去哪里重新打开。暂时不想处理可以先划掉。\n- 自律时段、自律模式、完全锁定进行中，或者开着防卸载时，手机设置里的「日期和时间」打不开。会弹出一页说明，写清楚为什么现在不能改、什么时候能改。\n- 防改时间更稳了。手机重启后时间往后跳了又还没联网核对时，进行中的限制按重启前剩下的时间接着算。联网后涟漪会核对一次时间。手机刚重启或时间被改过时，首页会有提示。\n- 新安装时，自律期间可用的 App 默认能选 10 个，以前是 5 个。已经保存的设置不变。\n- ColorOS 上打开设备管理器页会先弹验证码框，防卸载现在也能拦住这一页。\n\n这次只更新安卓，iPhone 版仍是 v0.1.5。\n\nSHA-256：`4c6f1b3e7bf9bd02039a6f964064325d991de277deeb2162cede4547eb8b7540`\n"
 }
