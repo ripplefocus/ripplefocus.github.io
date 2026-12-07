@@ -638,8 +638,8 @@ When a schedule, daily limit, Quick Focus, Complete Lock, session cap, opens cap
 ## reasons-plans
 - ZH: https://ripplefocus.github.io/reasons-plans/
 - EN: https://ripplefocus.github.io/en/reasons-plans/
-Reasons and plans: when the time for WeChat Channels or similar content runs out and you ask for more, or when you enter the unlock code, Ripple for Android v0.1.24 asks you to tap a reason or write one (no minimum length) and can set a plan with a reminder notification that gives no extra time. Settings, My reasons and plans shows the last 7 days (top reasons, busiest hours, notes), stored only on the phone, cleared in one tap. Extra time amounts and strict mode unchanged. Reason screens not yet checked on a real phone. iPhone v0.1.5 does not have it. No remote management.
-原因和计划：视频号这类内容时间用完想续或输解锁码时，涟漪安卓 v0.1.24 让你点选或自己写一个原因（不再要求满10字），可定个计划到点发提醒（只是通知，不多给时间）。设置「我的原因和计划」看最近7天原因分布、集中时段和写过的话，只存在手机上，可一键清除。能续多少时间和严格模式不变。点选原因页面这一版未在真机上看过。iPhone v0.1.5 没有此功能。没有远程管理。
+Reasons and plans: when the time for WeChat Channels or similar content runs out and you ask for more, Ripple for Android asks for a reason (since v0.1.24; since v0.1.37 you write it yourself, at least 5 characters not counting spaces, optional with an unlock code; the Rest page can also let you write a reason to keep going) and can set an optional plan, off by default, with a reminder notification that gives no extra time. The Reasons part of the Log tab shows the last 7 days (busiest hours, what you wrote), stored only on the phone, cleared in one tap. Extra time amounts and strict mode unchanged. iPhone v0.1.5 does not have it. No remote management.
+原因和计划：视频号这类内容时间用完想续，或在休息页想继续用时，涟漪安卓要你给个原因（v0.1.24 起要选原因，v0.1.37 起改成自己写一句，至少 5 个字，空格不算，用解锁码时可不写），可定个计划到点发提醒（计划默认关着，只是通知，不多给时间）。底栏「记录」的「原因」栏看最近7天集中时段和写过的话，只存在手机上，可一键清除。能续多少时间和严格模式不变。iPhone v0.1.5 没有此功能。没有远程管理。
 
 ## sleepover
 - ZH: https://ripplefocus.github.io/sleepover/
