@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ripplefocus.github.io/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/"/>
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/get/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/get/"/>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/get/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/get/"/>
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/block-short-videos/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/block-short-videos/"/>
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/block-short-videos/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/block-short-videos/"/>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/keep-alive-guide/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/keep-alive-guide/"/>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/keep-alive-guide/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/keep-alive-guide/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/parental-control/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/parental-control/"/>
@@ -84,7 +84,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/parental-control/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/parental-control/"/>
@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-appblock-stayfocused/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-appblock-stayfocused/"/>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-appblock-stayfocused/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-appblock-stayfocused/"/>
@@ -111,19 +111,19 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/llms.txt</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/llms-full.txt</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/kids-phone-by-age/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/kids-phone-by-age/"/>
@@ -132,7 +132,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/kids-phone-by-age/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/kids-phone-by-age/"/>
@@ -141,7 +141,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/stop-clock-change/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/stop-clock-change/"/>
@@ -150,7 +150,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/stop-clock-change/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/stop-clock-change/"/>
@@ -159,7 +159,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/exam-focus/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/exam-focus/"/>
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/exam-focus/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/exam-focus/"/>
@@ -177,7 +177,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/ios/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/ios/"/>
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/ios/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/ios/"/>
@@ -195,7 +195,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/wechat-channels-parental-control/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/wechat-channels-parental-control/"/>
@@ -204,7 +204,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/wechat-channels-parental-control/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/wechat-channels-parental-control/"/>
@@ -213,14 +213,14 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/school-hours/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/school-hours/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/school-hours/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/school-hours/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/school-hours/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/school-hours/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/school-hours/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/school-hours/"/>
@@ -228,238 +228,238 @@
 
   <url>
     <loc>https://ripplefocus.github.io/travel/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/travel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/travel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/travel/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/travel/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/travel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/travel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/travel/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/live-streaming/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/live-streaming/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/live-streaming/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/live-streaming/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/live-streaming/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/live-streaming/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/live-streaming/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/live-streaming/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/mobile-games/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/mobile-games/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/mobile-games/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/mobile-games/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/mobile-games/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/mobile-games/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/mobile-games/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/mobile-games/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/short-dramas/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/short-dramas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/short-dramas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/short-dramas/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/short-dramas/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/short-dramas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/short-dramas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/short-dramas/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/exam-season/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/exam-season/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/exam-season/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/exam-season/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/exam-season/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/exam-season/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/exam-season/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/exam-season/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/adhd-focus/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/adhd-focus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/adhd-focus/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/adhd-focus/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/adhd-focus/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/adhd-focus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/adhd-focus/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/adhd-focus/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/mealtime/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/mealtime/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/mealtime/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/mealtime/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/mealtime/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/mealtime/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/mealtime/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/mealtime/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/elderly-parents/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/elderly-parents/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/elderly-parents/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/elderly-parents/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/elderly-parents/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/elderly-parents/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/elderly-parents/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/elderly-parents/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/morning/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/morning/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/morning/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/morning/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/morning/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/morning/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/morning/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/morning/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/weekend/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/weekend/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/weekend/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/weekend/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/weekend/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/weekend/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/weekend/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/weekend/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/strict-mode/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/strict-mode/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/strict-mode/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/strict-mode/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/strict-mode/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/strict-mode/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/strict-mode/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/strict-mode/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/bedtime/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/bedtime/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/bedtime/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/bedtime/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/bedtime/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/bedtime/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/bedtime/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/bedtime/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/social-media-detox/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/social-media-detox/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/social-media-detox/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/social-media-detox/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/social-media-detox/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/social-media-detox/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/social-media-detox/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/social-media-detox/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/work-focus/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/work-focus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/work-focus/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/work-focus/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/work-focus/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/work-focus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/work-focus/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/work-focus/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/commute/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/commute/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/commute/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/commute/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/commute/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/commute/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/commute/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/commute/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/short-drama-games/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/short-drama-games/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/short-drama-games/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/short-drama-games/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/short-drama-games/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/short-drama-games/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/short-drama-games/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/short-drama-games/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/cet-winter-break/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/cet-winter-break/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/cet-winter-break/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/cet-winter-break/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/cet-winter-break/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/cet-winter-break/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/cet-winter-break/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/cet-winter-break/"/>
@@ -480,7 +480,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/quick-focus/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/quick-focus/"/>
@@ -489,7 +489,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/quick-focus/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/quick-focus/"/>
@@ -512,7 +512,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/faq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/faq/"/>
@@ -520,7 +520,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/faq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/faq/"/>
@@ -558,49 +558,49 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/split-screen/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/split-screen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/split-screen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/split-screen/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/split-screen/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/split-screen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/split-screen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/split-screen/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/family-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/family-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/family-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/family-time/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/family-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/family-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/family-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/family-time/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/bathroom/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/bathroom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/bathroom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/bathroom/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/bathroom/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/bathroom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/bathroom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/bathroom/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/anti-addiction-apps/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/anti-addiction-apps/"/>
@@ -610,7 +610,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/anti-addiction-apps/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/anti-addiction-apps/"/>
@@ -620,343 +620,343 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/wechat-time-allowance/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/wechat-time-allowance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/wechat-time-allowance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/wechat-time-allowance/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/wechat-time-allowance/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/wechat-time-allowance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/wechat-time-allowance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/wechat-time-allowance/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/workout/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/workout/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/workout/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/workout/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/workout/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/workout/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/workout/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/workout/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/shopping/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/shopping/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/shopping/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/shopping/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/shopping/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/shopping/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/shopping/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/shopping/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/trending-news/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/trending-news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/trending-news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/trending-news/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/trending-news/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/trending-news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/trending-news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/trending-news/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/web-novels/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/web-novels/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/web-novels/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/web-novels/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/web-novels/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/web-novels/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/web-novels/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/web-novels/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/homework-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/homework-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/homework-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/homework-time/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/homework-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/homework-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/homework-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/homework-time/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/binge-watching/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/binge-watching/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/binge-watching/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/binge-watching/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/binge-watching/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/binge-watching/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/binge-watching/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/binge-watching/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/chat-apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/chat-apps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/chat-apps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/chat-apps/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/chat-apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/chat-apps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/chat-apps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/chat-apps/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/xiaomi-redmi/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/xiaomi-redmi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/xiaomi-redmi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/xiaomi-redmi/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/xiaomi-redmi/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/xiaomi-redmi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/xiaomi-redmi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/xiaomi-redmi/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/practice-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/practice-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/practice-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/practice-time/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/practice-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/practice-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/practice-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/practice-time/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/eye-break/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/eye-break/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/eye-break/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/eye-break/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/eye-break/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/eye-break/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/eye-break/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/eye-break/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/block-websites/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/block-websites/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/block-websites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/block-websites/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/block-websites/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/block-websites/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/block-websites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/block-websites/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/digital-minimalism/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/digital-minimalism/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/digital-minimalism/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/digital-minimalism/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/digital-minimalism/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/digital-minimalism/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/digital-minimalism/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/digital-minimalism/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/huawei-honor/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/huawei-honor/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/huawei-honor/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/huawei-honor/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/huawei-honor/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/huawei-honor/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/huawei-honor/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/huawei-honor/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/oppo-coloros/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/oppo-coloros/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/oppo-coloros/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/oppo-coloros/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/oppo-coloros/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/oppo-coloros/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/oppo-coloros/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/oppo-coloros/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vivo-originos/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vivo-originos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vivo-originos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/vivo-originos/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vivo-originos/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vivo-originos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vivo-originos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/vivo-originos/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/couples-phone/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/couples-phone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/couples-phone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/couples-phone/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/couples-phone/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/couples-phone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/couples-phone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/couples-phone/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/back-to-routine/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/back-to-routine/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/back-to-routine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/back-to-routine/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/back-to-routine/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/back-to-routine/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/back-to-routine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/back-to-routine/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/library-study/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/library-study/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/library-study/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/library-study/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/library-study/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/library-study/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/library-study/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/library-study/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/bedtime-morning/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/bedtime-morning/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/bedtime-morning/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/bedtime-morning/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/bedtime-morning/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/bedtime-morning/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/bedtime-morning/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/bedtime-morning/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/after-dinner/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/after-dinner/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/after-dinner/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/after-dinner/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/after-dinner/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/after-dinner/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/after-dinner/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/after-dinner/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/waiting-queue/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/waiting-queue/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/waiting-queue/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/waiting-queue/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/waiting-queue/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/waiting-queue/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/waiting-queue/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/waiting-queue/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/tutoring-pickup/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/tutoring-pickup/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/tutoring-pickup/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/tutoring-pickup/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/tutoring-pickup/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/tutoring-pickup/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/tutoring-pickup/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/tutoring-pickup/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/traffic-jam/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/traffic-jam/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/traffic-jam/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/traffic-jam/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/traffic-jam/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/traffic-jam/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/traffic-jam/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/traffic-jam/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/cooking/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/cooking/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/cooking/"/>
@@ -964,7 +964,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/cooking/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/cooking/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/cooking/"/>
@@ -972,7 +972,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/playground-park/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/playground-park/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/playground-park/"/>
@@ -980,7 +980,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/playground-park/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/playground-park/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/playground-park/"/>
@@ -988,7 +988,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/hair-salon/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/hair-salon/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/hair-salon/"/>
@@ -996,7 +996,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/hair-salon/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/hair-salon/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/hair-salon/"/>
@@ -1004,7 +1004,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/cafe-tea-shop/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/cafe-tea-shop/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/cafe-tea-shop/"/>
@@ -1012,7 +1012,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/cafe-tea-shop/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/cafe-tea-shop/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/cafe-tea-shop/"/>
@@ -1020,7 +1020,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/airport-train/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/airport-train/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/airport-train/"/>
@@ -1028,7 +1028,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/airport-train/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/airport-train/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/airport-train/"/>
@@ -1036,7 +1036,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/restaurant-wait/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/restaurant-wait/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/restaurant-wait/"/>
@@ -1044,7 +1044,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/restaurant-wait/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/restaurant-wait/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/restaurant-wait/"/>
@@ -1052,7 +1052,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/supermarket/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/supermarket/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/supermarket/"/>
@@ -1060,7 +1060,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/supermarket/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/supermarket/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/supermarket/"/>
@@ -1068,7 +1068,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/parcel-pickup/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/parcel-pickup/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/parcel-pickup/"/>
@@ -1076,7 +1076,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/parcel-pickup/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/parcel-pickup/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/parcel-pickup/"/>
@@ -1084,7 +1084,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/ev-charging/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/ev-charging/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/ev-charging/"/>
@@ -1092,7 +1092,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/ev-charging/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/ev-charging/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/ev-charging/"/>
@@ -1100,7 +1100,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/sick-day/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/sick-day/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/sick-day/"/>
@@ -1108,7 +1108,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/sick-day/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/sick-day/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/sick-day/"/>
@@ -1116,7 +1116,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/baby-care/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/baby-care/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/baby-care/"/>
@@ -1124,7 +1124,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/baby-care/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/baby-care/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/baby-care/"/>
@@ -1132,7 +1132,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/walking/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/walking/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/walking/"/>
@@ -1140,7 +1140,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/walking/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/walking/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/walking/"/>
@@ -1148,7 +1148,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/tv-second-screen/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/tv-second-screen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/tv-second-screen/"/>
@@ -1156,7 +1156,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/tv-second-screen/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/tv-second-screen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/tv-second-screen/"/>
@@ -1164,7 +1164,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/family-gathering/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/family-gathering/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/family-gathering/"/>
@@ -1172,7 +1172,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/family-gathering/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/family-gathering/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/family-gathering/"/>
@@ -1180,7 +1180,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/chores/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/chores/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/chores/"/>
@@ -1188,7 +1188,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/chores/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/chores/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/chores/"/>
@@ -1196,7 +1196,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/stress-scrolling/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/stress-scrolling/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/stress-scrolling/"/>
@@ -1204,7 +1204,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/stress-scrolling/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/stress-scrolling/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/stress-scrolling/"/>
@@ -1212,7 +1212,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/hotel-stay/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/hotel-stay/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/hotel-stay/"/>
@@ -1220,7 +1220,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/hotel-stay/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/hotel-stay/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/hotel-stay/"/>
@@ -1228,7 +1228,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/rainy-cold-days/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/rainy-cold-days/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/rainy-cold-days/"/>
@@ -1236,7 +1236,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/rainy-cold-days/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/rainy-cold-days/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/rainy-cold-days/"/>
@@ -1244,7 +1244,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/home-arrival/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/home-arrival/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/home-arrival/"/>
@@ -1252,7 +1252,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/home-arrival/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/home-arrival/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/home-arrival/"/>
@@ -1260,7 +1260,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/night-waking/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/night-waking/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/night-waking/"/>
@@ -1268,7 +1268,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/night-waking/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/night-waking/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/night-waking/"/>
@@ -1276,7 +1276,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/complete-lock/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/complete-lock/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/complete-lock/"/>
@@ -1284,7 +1284,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/complete-lock/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/complete-lock/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/complete-lock/"/>
@@ -1292,7 +1292,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/sunday-night/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/sunday-night/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/sunday-night/"/>
@@ -1300,7 +1300,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/sunday-night/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/sunday-night/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/sunday-night/"/>
@@ -1308,7 +1308,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/reward-scrolling/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/reward-scrolling/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/reward-scrolling/"/>
@@ -1316,7 +1316,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/reward-scrolling/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/reward-scrolling/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/reward-scrolling/"/>
@@ -1324,7 +1324,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/new-phone/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/new-phone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/new-phone/"/>
@@ -1332,7 +1332,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/new-phone/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/new-phone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/new-phone/"/>
@@ -1340,7 +1340,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/study-apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/study-apps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/study-apps/"/>
@@ -1348,7 +1348,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/study-apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/study-apps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/study-apps/"/>
@@ -1356,7 +1356,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/procrastination/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/procrastination/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/procrastination/"/>
@@ -1364,7 +1364,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/procrastination/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/procrastination/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/procrastination/"/>
@@ -1372,7 +1372,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/boredom/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/boredom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/boredom/"/>
@@ -1380,7 +1380,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/boredom/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/boredom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/boredom/"/>
@@ -1388,7 +1388,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/fandom/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/fandom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/fandom/"/>
@@ -1396,7 +1396,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/fandom/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/fandom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/fandom/"/>
@@ -1404,7 +1404,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/checking-likes/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/checking-likes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/checking-likes/"/>
@@ -1412,7 +1412,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/checking-likes/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/checking-likes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/checking-likes/"/>
@@ -1420,7 +1420,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/work-from-home/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/work-from-home/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/work-from-home/"/>
@@ -1428,7 +1428,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/work-from-home/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/work-from-home/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/work-from-home/"/>
@@ -1436,7 +1436,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/dorm-life/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/dorm-life/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/dorm-life/"/>
@@ -1444,7 +1444,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/dorm-life/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/dorm-life/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/dorm-life/"/>
@@ -1452,7 +1452,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/new-year-goals/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/new-year-goals/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/new-year-goals/"/>
@@ -1460,7 +1460,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/new-year-goals/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/new-year-goals/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/new-year-goals/"/>
@@ -1468,7 +1468,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/role-model/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/role-model/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/role-model/"/>
@@ -1476,7 +1476,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/role-model/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/role-model/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/role-model/"/>
@@ -1484,7 +1484,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/friends-hangout/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/friends-hangout/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/friends-hangout/"/>
@@ -1492,7 +1492,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/friends-hangout/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/friends-hangout/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/friends-hangout/"/>
@@ -1500,7 +1500,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/grandparents-house/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/grandparents-house/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/grandparents-house/"/>
@@ -1508,7 +1508,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/grandparents-house/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/grandparents-house/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/grandparents-house/"/>
@@ -1516,7 +1516,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/summer-vacation/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/summer-vacation/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/summer-vacation/"/>
@@ -1524,7 +1524,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/summer-vacation/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/summer-vacation/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/summer-vacation/"/>
@@ -1532,7 +1532,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/night-shift/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/night-shift/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/night-shift/"/>
@@ -1540,7 +1540,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/night-shift/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/night-shift/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/night-shift/"/>
@@ -1548,7 +1548,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/writing-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/writing-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/writing-time/"/>
@@ -1556,7 +1556,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/writing-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/writing-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/writing-time/"/>
@@ -1564,7 +1564,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/screen-time-report/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/screen-time-report/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/screen-time-report/"/>
@@ -1572,7 +1572,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/screen-time-report/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/screen-time-report/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/screen-time-report/"/>
@@ -1580,7 +1580,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/phone-free-day/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/phone-free-day/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/phone-free-day/"/>
@@ -1588,7 +1588,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/phone-free-day/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/phone-free-day/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/phone-free-day/"/>
@@ -1596,7 +1596,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/cinema/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/cinema/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/cinema/"/>
@@ -1604,7 +1604,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/cinema/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/cinema/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/cinema/"/>
@@ -1612,7 +1612,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/outdoor-trip/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/outdoor-trip/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/outdoor-trip/"/>
@@ -1620,7 +1620,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/outdoor-trip/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/outdoor-trip/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/outdoor-trip/"/>
@@ -1628,7 +1628,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/museum/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/museum/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/museum/"/>
@@ -1636,7 +1636,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/museum/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/museum/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/museum/"/>
@@ -1644,7 +1644,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/board-games/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/board-games/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/board-games/"/>
@@ -1652,7 +1652,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/board-games/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/board-games/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/board-games/"/>
@@ -1660,7 +1660,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/hobby-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/hobby-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/hobby-time/"/>
@@ -1668,7 +1668,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/hobby-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/hobby-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/hobby-time/"/>
@@ -1676,7 +1676,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/pet-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/pet-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/pet-time/"/>
@@ -1684,7 +1684,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/pet-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/pet-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/pet-time/"/>
@@ -1692,7 +1692,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/gardening/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/gardening/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/gardening/"/>
@@ -1700,7 +1700,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/gardening/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/gardening/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/gardening/"/>
@@ -1708,7 +1708,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-built-in/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-built-in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-built-in/"/>
@@ -1716,7 +1716,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-built-in/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-built-in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-built-in/"/>
@@ -1724,7 +1724,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-one-sec-screenzen/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-one-sec-screenzen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-one-sec-screenzen/"/>
@@ -1732,7 +1732,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-one-sec-screenzen/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-one-sec-screenzen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-one-sec-screenzen/"/>
@@ -1740,7 +1740,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-opal-freedom/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-opal-freedom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-opal-freedom/"/>
@@ -1748,7 +1748,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-opal-freedom/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-opal-freedom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-opal-freedom/"/>
@@ -1756,7 +1756,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/usage-calendar/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/usage-calendar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/usage-calendar/"/>
@@ -1764,7 +1764,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/usage-calendar/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/usage-calendar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/usage-calendar/"/>
@@ -1772,7 +1772,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-offphone-forest/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-offphone-forest/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-offphone-forest/"/>
@@ -1780,7 +1780,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-offphone-forest/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-offphone-forest/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-offphone-forest/"/>
@@ -1804,7 +1804,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-stayfree-actiondash/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-stayfree-actiondash/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-stayfree-actiondash/"/>
@@ -1812,7 +1812,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-stayfree-actiondash/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-stayfree-actiondash/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-stayfree-actiondash/"/>
@@ -1820,7 +1820,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-qustodio-bark/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-qustodio-bark/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-qustodio-bark/"/>
@@ -1828,7 +1828,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-qustodio-bark/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-qustodio-bark/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-qustodio-bark/"/>
@@ -1836,7 +1836,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/borrowed-phone/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/borrowed-phone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/borrowed-phone/"/>
@@ -1844,7 +1844,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/borrowed-phone/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/borrowed-phone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/borrowed-phone/"/>
@@ -1852,7 +1852,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/revenge-bedtime/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/revenge-bedtime/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/revenge-bedtime/"/>
@@ -1860,7 +1860,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/revenge-bedtime/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/revenge-bedtime/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/revenge-bedtime/"/>
@@ -1868,7 +1868,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-blocksite-lockmeout/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-blocksite-lockmeout/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-blocksite-lockmeout/"/>
@@ -1876,7 +1876,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-blocksite-lockmeout/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-blocksite-lockmeout/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-blocksite-lockmeout/"/>
@@ -1884,7 +1884,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/screen-time-challenge/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/screen-time-challenge/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/screen-time-challenge/"/>
@@ -1892,7 +1892,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/screen-time-challenge/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/screen-time-challenge/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/screen-time-challenge/"/>
@@ -1900,7 +1900,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-teen-modes/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-teen-modes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-teen-modes/"/>
@@ -1908,7 +1908,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-teen-modes/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-teen-modes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-teen-modes/"/>
@@ -1916,7 +1916,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/tablet/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/tablet/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/tablet/"/>
@@ -1924,7 +1924,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/tablet/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/tablet/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/tablet/"/>
@@ -1932,7 +1932,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/reward-video-apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/reward-video-apps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/reward-video-apps/"/>
@@ -1940,7 +1940,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/reward-video-apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/reward-video-apps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/reward-video-apps/"/>
@@ -1948,7 +1948,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/parents-away/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/parents-away/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/parents-away/"/>
@@ -1956,7 +1956,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/parents-away/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/parents-away/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/parents-away/"/>
@@ -1964,7 +1964,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/hospital-stay/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/hospital-stay/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/hospital-stay/"/>
@@ -1972,7 +1972,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/hospital-stay/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/hospital-stay/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/hospital-stay/"/>
@@ -1980,7 +1980,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/living-alone/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/living-alone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/living-alone/"/>
@@ -1988,7 +1988,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/living-alone/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/living-alone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/living-alone/"/>
@@ -1996,7 +1996,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-brick-unpluq/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-brick-unpluq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-brick-unpluq/"/>
@@ -2004,7 +2004,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-brick-unpluq/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-brick-unpluq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-brick-unpluq/"/>
@@ -2012,7 +2012,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-clearspace-jomo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-clearspace-jomo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-clearspace-jomo/"/>
@@ -2020,7 +2020,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-clearspace-jomo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-clearspace-jomo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-clearspace-jomo/"/>
@@ -2028,7 +2028,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-yourhour-regain/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-yourhour-regain/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-yourhour-regain/"/>
@@ -2036,7 +2036,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-yourhour-regain/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-yourhour-regain/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-yourhour-regain/"/>
@@ -2044,7 +2044,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-olauncher-minimalist/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-olauncher-minimalist/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-olauncher-minimalist/"/>
@@ -2052,7 +2052,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-olauncher-minimalist/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-olauncher-minimalist/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-olauncher-minimalist/"/>
@@ -2060,7 +2060,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-kidslox-famisafe/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-kidslox-famisafe/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-kidslox-famisafe/"/>
@@ -2068,7 +2068,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-kidslox-famisafe/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-kidslox-famisafe/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-kidslox-famisafe/"/>
@@ -2076,7 +2076,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-flipd-space/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-flipd-space/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-flipd-space/"/>
@@ -2084,7 +2084,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-flipd-space/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-flipd-space/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-flipd-space/"/>
@@ -2092,7 +2092,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-focusme-blockerx/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-focusme-blockerx/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-focusme-blockerx/"/>
@@ -2100,7 +2100,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-focusme-blockerx/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-focusme-blockerx/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-focusme-blockerx/"/>
@@ -2108,7 +2108,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-ourpact-norton-family/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-ourpact-norton-family/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-ourpact-norton-family/"/>
@@ -2116,7 +2116,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-ourpact-norton-family/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-ourpact-norton-family/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-ourpact-norton-family/"/>
@@ -2124,7 +2124,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-timelimit-detoxdroid/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-timelimit-detoxdroid/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-timelimit-detoxdroid/"/>
@@ -2132,7 +2132,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-timelimit-detoxdroid/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-timelimit-detoxdroid/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-timelimit-detoxdroid/"/>
@@ -2140,7 +2140,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-microsoft-family-safety/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-microsoft-family-safety/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-microsoft-family-safety/"/>
@@ -2148,7 +2148,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-microsoft-family-safety/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-microsoft-family-safety/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-microsoft-family-safety/"/>
@@ -2156,7 +2156,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-buzuoshoujikong-tomatodo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-buzuoshoujikong-tomatodo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-buzuoshoujikong-tomatodo/"/>
@@ -2164,7 +2164,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-buzuoshoujikong-tomatodo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-buzuoshoujikong-tomatodo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-buzuoshoujikong-tomatodo/"/>
@@ -2172,7 +2172,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-zenze-mobicip/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-zenze-mobicip/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-zenze-mobicip/"/>
@@ -2180,7 +2180,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-zenze-mobicip/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-zenze-mobicip/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-zenze-mobicip/"/>
@@ -2188,7 +2188,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/alternatives/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/alternatives/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/alternatives/"/>
@@ -2196,7 +2196,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/alternatives/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/alternatives/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/alternatives/"/>
@@ -2204,7 +2204,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/stopped-blocking/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/stopped-blocking/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/stopped-blocking/"/>
@@ -2212,7 +2212,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/stopped-blocking/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/stopped-blocking/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/stopped-blocking/"/>
@@ -2220,7 +2220,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/start-again/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/start-again/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/start-again/"/>
@@ -2228,7 +2228,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/start-again/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/start-again/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/start-again/"/>
@@ -2236,7 +2236,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-tiedsiren-holdfast/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-tiedsiren-holdfast/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-tiedsiren-holdfast/"/>
@@ -2244,7 +2244,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-tiedsiren-holdfast/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-tiedsiren-holdfast/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-tiedsiren-holdfast/"/>
@@ -2252,18 +2252,18 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/zh-tw/anti-addiction-apps/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/anti-addiction-apps/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ripplefocus.github.io/zh-tw/anti-addiction-apps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/anti-addiction-apps/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/zh-tw/mobile-games/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/slow-breathing/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/slow-breathing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/slow-breathing/"/>
@@ -2271,7 +2271,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/slow-breathing/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/slow-breathing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/slow-breathing/"/>
@@ -2279,7 +2279,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/blocked-relax/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/blocked-relax/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/blocked-relax/"/>
@@ -2287,7 +2287,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/blocked-relax/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/blocked-relax/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/blocked-relax/"/>
@@ -2295,7 +2295,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/winter-break/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/winter-break/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/winter-break/"/>
@@ -2303,7 +2303,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/winter-break/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/winter-break/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/winter-break/"/>
@@ -2311,7 +2311,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/sleepover/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/sleepover/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/sleepover/"/>
@@ -2319,7 +2319,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/sleepover/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/sleepover/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/sleepover/"/>
@@ -2327,7 +2327,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/reasons-plans/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/reasons-plans/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/reasons-plans/"/>
@@ -2335,7 +2335,7 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/reasons-plans/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/reasons-plans/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/reasons-plans/"/>
@@ -2343,84 +2343,84 @@
   </url>
   <url>
     <loc>https://ripplefocus.github.io/free-android-app-no-ads/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/free-android-app-no-ads/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/free-android-app-no-ads/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/free-android-app-no-ads/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/free-android-app-no-ads/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/free-android-app-no-ads/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/free-android-app-no-ads/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/free-android-app-no-ads/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/limit-kid-app-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/limit-kid-app-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/limit-kid-app-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/limit-kid-app-time/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/limit-kid-app-time/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/limit-kid-app-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/limit-kid-app-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/limit-kid-app-time/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/app-daily-usage/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/app-daily-usage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/app-daily-usage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/app-daily-usage/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/app-daily-usage/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/app-daily-usage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/app-daily-usage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/app-daily-usage/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/offline-parental-control/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/offline-parental-control/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/offline-parental-control/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/offline-parental-control/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/offline-parental-control/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/offline-parental-control/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/offline-parental-control/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/offline-parental-control/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/vs-willstone/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-willstone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-willstone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/vs-willstone/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/vs-willstone/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/vs-willstone/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/vs-willstone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/vs-willstone/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/unlock-code/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/unlock-code/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/unlock-code/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/unlock-code/"/>
   </url>
   <url>
     <loc>https://ripplefocus.github.io/en/unlock-code/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ripplefocus.github.io/unlock-code/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ripplefocus.github.io/en/unlock-code/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ripplefocus.github.io/en/unlock-code/"/>
