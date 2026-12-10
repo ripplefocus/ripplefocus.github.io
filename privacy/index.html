@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://ripplefocus.github.io/privacy/">
 <meta property="og:image" content="https://ripplefocus.github.io/og-preview.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"PrivacyPolicy","name":"Ripple privacy policy","url":"https://ripplefocus.github.io/privacy/","inLanguage":"en","dateModified":"2026-12-06","isFamilyFriendly":true,"publisher":{"@type":"Organization","name":"Ripple","url":"https://ripplefocus.github.io/en/","email":"dzytmk@qq.com","logo":"https://ripplefocus.github.io/logo.png"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PrivacyPolicy","name":"Ripple privacy policy","url":"https://ripplefocus.github.io/privacy/","inLanguage":"en","dateModified":"2026-12-10","isFamilyFriendly":true,"publisher":{"@type":"Organization","name":"Ripple","url":"https://ripplefocus.github.io/en/","email":"dzytmk@qq.com","logo":"https://ripplefocus.github.io/logo.png"}}</script>
 <style>
 :root{
   --bg:#F9FAFD;--card:#FFFFFF;--ink:#36475A;--ink2:#61718A;--ink3:#8C99AD;
@@ -64,7 +64,7 @@ footer a:hover{color:var(--primary)}
   </nav>
 </header>
 <h1>Ripple privacy policy</h1>
-<p class="updated">Last updated: December 6, 2026</p>
+<p class="updated">Last updated: December 10, 2026</p>
 <div class="prose">
 <h2>What stays on your phone</h2>
 <p>Ripple does not require an account. There are no ads and no in-app purchases.</p>
@@ -74,6 +74,7 @@ footer a:hover{color:var(--primary)}
 <p>Since version 0.1.6, the first time you open Ripple each day it sends one anonymous count. This is used to see how many devices use each version. The count goes to GoatCounter and to PostHog (US Cloud).</p>
 <p>GoatCounter receives the platform (Android or iOS), the app version, install age as a range (the same day, 1 to 6 days, 7 to 29 days, or 30 days and more), whether this is a new install or an update, and a random install ID made on the phone.</p>
 <p>PostHog receives the platform, the app version and version code, the exact number of days since install, whether this is a new install or an update, the language you use in the app (English or Chinese), whether the phone is marked as a test device, and the same random install ID. Ripple asks PostHog not to store the IP address.</p>
+<p>Starting with Android version 0.1.40, Ripple's background service also sends PostHog one anonymous record a day that says whether each protection is on: accessibility, device admin, anti-uninstall, whether any rules are set, whether a rule is active right now, and whether Complete Lock is active. When protection blocks an uninstall, a clear data attempt or a system settings page, or when device admin is turned off, Ripple also sends an anonymous note saying which of these happened, with a daily cap. These records use the same random install ID, also ask PostHog not to store the IP address, and never include your rules, your app list or your usage time.</p>
 <p>The random ID is not your device ID, advertising ID or IMEI. It is not linked to your name, phone number or contacts. If you uninstall and reinstall, a new ID is made. These counts do not include which apps you use or how long you use them.</p>
 
 <h2>Checking for updates</h2>
@@ -95,7 +96,7 @@ footer a:hover{color:var(--primary)}
 <p>Questions about this policy: <a href="mailto:dzytmk@qq.com">dzytmk@qq.com</a></p>
 <p>Website: <a href="https://ripplefocus.github.io/en/">https://ripplefocus.github.io/en/</a></p>
 </div>
-<!--updated--><p class="page-updated" style="text-align:center;font-size:13px;color:#8C99AD;margin:18px 0 0">Last updated: <time datetime="2026-12-06">2026-12-06</time></p><!--/updated-->
+<!--updated--><p class="page-updated" style="text-align:center;font-size:13px;color:#8C99AD;margin:18px 0 0">Last updated: <time datetime="2026-12-10">2026-12-10</time></p><!--/updated-->
 <footer>
 <a href="mailto:dzytmk@qq.com">Contact dzytmk@qq.com</a> · Ripple · <a href="../en/">English home</a> · <a href="../en/faq/">FAQ</a> · <a href="../zh/privacy/">中文版</a>
 </footer>
